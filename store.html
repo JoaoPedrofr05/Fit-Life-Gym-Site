@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Loja — Fit Life Gym</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><h1>Fit Life <span>Gym</span></h1></div>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="about.html">Sobre</a>
+      <a href="plans.html">Planos</a>
+      <a href="gallery.html">Galeria</a>
+      <a href="store.html" class="active">Loja</a>
+      <a href="partners.html">Profissionais</a>
+      <a href="contact.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Loja — Retirar na academia</h2>
+    <p>Os pedidos são para retirada no local. Selecione a quantidade e finalize o pedido.</p>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Products will be injected by script -->
+    </div>
+
+    <aside class="cart">
+      <h3>Carrinho</h3>
+      <div id="cartItems"></div>
+      <div class="cart-total">Total: <span id="cartTotal">R$ 0,00</span></div>
+      <button id="checkoutBtn" class="btn primary">Finalizar Pedido (Retirada)</button>
+      <p class="small">Ao finalizar, você receberá instruções para retirar na academia.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year6"></span> Fit Life Gym</div>
+  </footer>
+</body>
+</html>

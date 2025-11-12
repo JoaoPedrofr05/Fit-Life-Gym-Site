@@ -1,0 +1,1 @@
+Fit Life Gym - Site package\n- Unzip and upload all files to your GitHub repository (root).\n- Make sure main branch is selected for GitHub Pages and root (/).\n- Edit partners.html to update contacts.\n- Images are hotlinked from Unsplash; if you want local images, replace src in HTML and add to 'assets' folder.

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fit Life Gym</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Fit Life <span>Gym</span></h1>
+      <p class="tag">Força, saúde e bem-estar</p>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Início</a>
+      <a href="about.html">Sobre</a>
+      <a href="plans.html">Planos</a>
+      <a href="gallery.html">Galeria</a>
+      <a href="store.html">Loja</a>
+      <a href="partners.html">Profissionais</a>
+      <a href="contact.html">Contato</a>
+    </nav>
+    <button class="btn-toggle" id="mobileMenuBtn">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Bem-vindo à <strong>Fit Life Gym</strong></h2>
+        <p>Treinos personalizados, profissionais qualificados e um ambiente pensado para resultados.</p>
+        <div class="hero-ctas">
+          <a href="plans.html" class="btn primary">Ver Planos</a>
+          <a href="store.html" class="btn">Visitar Loja</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1594737625785-4b8f6d3e1a2a?q=80&w=1200&auto=format&fit=crop" alt="academia" />
+      </div>
+    </section>
+
+    <section class="opening">
+      <div>
+        <h3>Horário de Funcionamento</h3>
+        <p>De <strong>05:00</strong> até <strong>23:00</strong> todos os dias</p>
+      </div>
+      <div>
+        <h3>Local</h3>
+        <p>Av. Principal, 123 — Centro</p>
+      </div>
+      <div>
+        <h3>Atendimento</h3>
+        <p>Suporte e informação pelo formulário de contato ou email: <a href="mailto:contato@fitlifegym.com">contato@fitlifegym.com</a></p>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <img src="https://images.unsplash.com/photo-1546484959-f6b8d9f5b3e3?q=80&w=800&auto=format&fit=crop" alt="treino" />
+        <h4>Treinadores</h4>
+        <p>Equipe qualificada com planos personalizados.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1544016564-8f8b6b5f2b1e?q=80&w=800&auto=format&fit=crop" alt="nutrição" />
+        <h4>Nutrição</h4>
+        <p>Parceiros nutricionistas para orientar sua alimentação.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1571019613914-85f342c52c3b?q=80&w=800&auto=format&fit=crop" alt="suplemento" />
+        <h4>Suplementos</h4>
+        <p>Loja com produtos selecionados — retirar no local.</p>
+      </article>
+    </section>
+
+    <section class="sponsors" aria-label="Patrocinadores">
+      <h3>Patrocinadores</h3>
+      <div class="sponsor-list" id="sponsorList">
+        <div class="sponsor-card"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=400&auto=format&fit=crop" alt="sponsor" /><p>SuppCo</p></div>
+        <div class="sponsor-card"><img src="https://images.unsplash.com/photo-1515169067865-5387ec356754?q=80&w=400&auto=format&fit=crop" alt="sponsor" /><p>EnergyBrand</p></div>
+        <div class="sponsor-card"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?q=80&w=400&auto=format&fit=crop" alt="sponsor" /><p>WearFit</p></div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h3>Receba novidades</h3>
+      <form id="newsletterForm">
+        <input type="email" placeholder="seu@email.com" required />
+        <button class="btn">Assinar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> Fit Life Gym — Aberto das 05:00 às 23:00</div>
+    <div>Desenvolvido por João Pedro</div>
+  </footer>
+
+</body>
+</html>

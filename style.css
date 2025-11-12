@@ -1,0 +1,113 @@
+/* Fit Life Gym — style.css */
+:root{
+  --bg:#0b0f0b;
+  --panel:#0f1a0f;
+  --accent:#00c853;
+  --muted:#9aa599;
+  --glass: rgba(255,255,255,0.03);
+  --card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.12));
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#071007 0%, #07110a 100%);
+  color:#e6f2ea;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Header */
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 20px;
+  gap:20px;
+  background:transparent;
+  position:sticky;
+  top:0;
+  z-index:50;
+  backdrop-filter: blur(6px);
+}
+.brand h1{margin:0;font-size:20px}
+.brand h1 span{color:var(--accent)}
+.brand .tag{margin:0;font-size:12px;color:var(--muted)}
+
+.main-nav{display:flex;gap:12px}
+.main-nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px;transition:all .25s}
+.main-nav a.active, .main-nav a:hover{background:var(--glass);color:var(--accent);transform:translateY(-2px)}
+
+.btn-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,0.03);padding:6px;border-radius:6px;color:inherit}
+
+/* Hero */
+.hero{
+  display:grid;grid-template-columns:1fr 480px;gap:30px;align-items:center;padding:40px 20px;
+}
+.hero-content h2{font-size:34px;margin:0 0 10px}
+.hero-content p{color:var(--muted);margin:0 0 16px}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:inherit;text-decoration:none;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#00e676);color:#021102;border:none;box-shadow:0 8px 30px rgba(0,200,83,0.08)}
+.hero-image img{width:100%;height:320px;object-fit:cover;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+
+/* Sections */
+.container{max-width:1100px;margin:30px auto;padding:0 20px}
+.opening{display:flex;gap:18px;justify-content:space-between;padding:20px;max-width:1100px;margin:0 auto}
+.opening div{background:var(--panel);padding:12px;border-radius:8px;flex:1;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px;max-width:1100px;margin:0 auto}
+.features article{background:var(--panel);padding:12px;border-radius:10px;text-align:center;transition:transform .3s;overflow:hidden}
+.features article img{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+.features article:hover{transform:translateY(-6px)}
+
+/* Plans */
+.plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.plan-card{background:var(--panel);padding:18px;border-radius:12px;text-align:center}
+.plan-card.featured{border:2px solid rgba(0,200,83,0.12);transform:scale(1.03)}
+.price{font-size:22px;margin:10px 0}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery-grid img{width:100%;height:200px;object-fit:cover;border-radius:8px;transition:transform .25s}
+.gallery-grid img:hover{transform:scale(1.03)}
+
+/* Sponsors */
+.sponsors{padding:20px;max-width:1100px;margin:30px auto}
+.sponsor-list{display:flex;gap:12px;overflow:auto;padding:8px}
+.sponsor-card{min-width:160px;background:var(--panel);padding:10px;border-radius:10px;text-align:center;flex:0 0 auto}
+
+/* Newsletter */
+.newsletter{display:flex;gap:8px;align-items:center;justify-content:center;padding:20px}
+.newsletter input{padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;min-width:260px}
+
+/* Footer */
+.site-footer{display:flex;justify-content:space-between;padding:14px 20px;border-top:1px solid rgba(255,255,255,0.02);color:var(--muted);font-size:13px}
+
+/* Contact & store layout */
+.contact-page .container{display:grid;grid-template-columns:1fr 320px;gap:20px}
+.contact-page form label{display:block;margin-bottom:10px}
+.contact-page input, .contact-page textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+
+/* Store */
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.product{background:var(--panel);padding:12px;border-radius:10px;display:flex;flex-direction:column;gap:8px}
+.product img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.cart{position:fixed;right:20px;bottom:20px;width:300px;background:var(--panel);padding:12px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+.cart .small{font-size:12px;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr; padding:20px}
+  .features{grid-template-columns:1fr}
+  .plans-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .main-nav{display:none}
+  .btn-toggle{display:block}
+  .contact-page .container{grid-template-columns:1fr}
+}
+
+/* small animations */
+.fade-in{animation:fadeIn .8s ease both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}

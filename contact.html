@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contato — Fit Life Gym</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><h1>Fit Life <span>Gym</span></h1></div>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="about.html">Sobre</a>
+      <a href="plans.html">Planos</a>
+      <a href="gallery.html">Galeria</a>
+      <a href="store.html">Loja</a>
+      <a href="partners.html">Profissionais</a>
+      <a href="contact.html" class="active">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container contact-page">
+    <h2>Fale conosco</h2>
+    <form id="contactForm">
+      <label>Nome<input type="text" id="cname" required></label>
+      <label>Email<input type="email" id="cemail" required></label>
+      <label>Telefone<input type="tel" id="cphone"></label>
+      <label>Mensagem<textarea id="cmessage" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Enviar</button>
+    </form>
+
+    <section class="map-card">
+      <h3>Endereço</h3>
+      <p>Av. Principal, 123 — Centro</p>
+      <p>Horário: 05:00 — 23:00</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year7"></span> Fit Life Gym</div>
+  </footer>
+</body>
+</html>
